@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VIVEDU ACADEMY - Home</title>
+<link rel="icon" type="image/png" href="images/favicon-192.png">
+<link rel="stylesheet" href="style.css">
+<!-- Font Awesome CDN used for icons (requires internet when using) -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<header>VIVEDU ACADEMY</header>
+
+<nav>
+  <div class="nav-container">
+    <span class="menu-toggle" onclick="toggleMenu()">☰</span>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Empowering Education for a Brighter Future</h1>
+    <p>Join VIVEDU ACADEMY to learn, grow, and achieve your dreams with world-class courses.</p>
+    <a class="btn" href="courses.html">Explore Courses</a>
+  </div>
+</section>
+
+<div class="container">
+  <h2>Why choose VIVEDU ACADEMY?</h2>
+  <p>We provide industry-aligned courses, hands-on projects, and mentorship to help learners transform their careers.</p>
+</div>
+
+<footer>&copy; 2025 VIVEDU ACADEMY | All Rights Reserved</footer>
+
+<script>
+function toggleMenu(){ document.querySelector('nav ul').classList.toggle('active'); }
+// Scroll reveal basics
+document.addEventListener('DOMContentLoaded', function(){
+  const revealEls = document.querySelectorAll('section, .container, .course-card, .team-card');
+  revealEls.forEach(el => { el.style.opacity='0'; el.style.transform='translateY(20px)'; el.style.transition='all .7s ease'; });
+  function reveal(){ const wh = window.innerHeight; revealEls.forEach(el=>{ if(el.getBoundingClientRect().top < wh - 80){ el.style.opacity='1'; el.style.transform='translateY(0)'; }});}
+  window.addEventListener('scroll', reveal); window.addEventListener('load', reveal); reveal();
+});
+</script>
+
+</body>
+</html>

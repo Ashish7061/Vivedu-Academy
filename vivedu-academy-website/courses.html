@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Courses - VIVEDU ACADEMY</title>
+<link rel="icon" type="image/png" href="images/favicon-192.png">
+<link rel="stylesheet" href="style.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+<header>VIVEDU ACADEMY</header>
+<nav>
+  <div class="nav-container">
+    <span class="menu-toggle" onclick="toggleMenu()">☰</span>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="container">
+  <h1>Our Courses</h1>
+  <p>Learn from industry experts with practical skills and real-world projects.</p>
+
+  <div class="courses-grid">
+    <div class="course-card">
+      <img src="images/course-civil.svg" alt="Civil" style="width:80px;height:80px;margin-bottom:12px;">
+      <h3>Civil Engineering Fundamentals</h3>
+      <p>Master the core concepts of structural design, materials, and construction.</p>
+      <a class="btn" href="#">View Course</a>
+    </div>
+
+    <div class="course-card">
+      <img src="images/course-code.svg" alt="CS" style="width:80px;height:80px;margin-bottom:12px;">
+      <h3>Computer Science & Programming</h3>
+      <p>Learn coding, algorithms, and software development with hands-on projects.</p>
+      <a class="btn" href="#">View Course</a>
+    </div>
+
+    <div class="course-card">
+      <img src="images/course-data.svg" alt="Data" style="width:80px;height:80px;margin-bottom:12px;">
+      <h3>Data Analytics & AI</h3>
+      <p>Analyze data, build models, and use AI tools for decision making.</p>
+      <a class="btn" href="#">View Course</a>
+    </div>
+
+    <div class="course-card">
+      <img src="images/course-env.svg" alt="Env" style="width:80px;height:80px;margin-bottom:12px;">
+      <h3>Geography & Environmental Studies</h3>
+      <p>Understand Earth systems, climate, and sustainable development practices.</p>
+      <a class="btn" href="#">View Course</a>
+    </div>
+
+  </div>
+</div>
+
+<footer>&copy; 2025 VIVEDU ACADEMY | All Rights Reserved</footer>
+
+<script>
+function toggleMenu(){ document.querySelector('nav ul').classList.toggle('active'); }
+</script>
+</body>
+</html>
